@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kababjees Clone</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-[#f5f5f5] font-[Inter]">
+
+<!-- HEADER -->
+<header class=" flex items-center justify-between">
+
+  <!-- Logo -->
+  <div class="gap-2 flex">
+    <div class=" gap-2">
+    <img src="https://kababjeesfriedchicken.com/_next/image?url=%2Fassets%2Fimages%2Fkababbjeesfriedchicken%2FLogo.png&w=256&q=75" class="w-ful px-10 py-3">
+
+  </div>
+
+  <!-- Actions -->
+  <div class="flex items-center gap-4 mt-20">
+
+    <!-- Location -->
+    <div class="flex items-center gap-2 border rounded-lg px-4 py-2 bg-gray-50">
+      <span class="text-red-500">📍</span>
+      <div class="text-sm">
+        <p class="font-semibold">Change Location</p>
+        <p class="text-xs text-gray-500">Gulshan e Iqbal</p>
+      </div>
+    </div>
+     <!-- Contact -->
+    <div class="flex items-center gap-2 border rounded-lg px-4 py-2 bg-gray-50">
+      📞
+      <div class="text-sm">
+        <p class="font-semibold">Contact us</p>
+        <p class="text-xs text-gray-500">021-111-666-111</p>
+      </div>
+    </div>
+
+        <div  class="gap-2 flex ml-80">
+    <div class="flex items-center gap-2 border rounded-lg px-4 py-2 bg-gray-50">
+      📝
+      <div class="text-sm">
+        <p class="font-semibold">Submit Your Complaint</p>
+        <p class="text-xs text-gray-500">Share With Us</p>
+      </div>
+    </div>
+
+    <!-- Cart -->
+    <div class="relative text-xl">
+      🍗
+      <span class="absolute -top-2 -right-2 bg-yellow-400 text-xs px-1 rounded-full">1</span>
+    </div>
+
+    <!-- Menu -->
+    <div class="bg-red-100 text-red-500 p-2 rounded-lg text-xl">
+      ☰
+    </div>
+
+  </div>
+</header>
+
+
+<!-- HERO -->
+<section class="px-6 mt-4">
+  <div class="rounded-2xl overflow-hidden">
+    <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1774358215-indolj-cover.webp%3Fver%3D10&w=1920&q=90" class="w-full h-[500px] object-cover">
+  </div>
+</section>
+
+
+<!-- CATEGORIES -->
+<section class="px-10 mt-6">
+  <div class="flex items-center gap-10 overflow-x-auto">
+
+    <!-- Item -->
+    <div class="flex flex-col items-center min-w-[100px]">
+      <div class="bg-red-500 w-24 h-28 rounded-t-full flex items-center justify-center">
+        <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1771497499-Ramadan-Deals-icon.png%3Fq%3D10&w=96&q=75" class="bg-red-500 w-24 h-28 rounded-t-full flex items-center justify-center object-cover">
+      </div>
+      <p class="mt-2 text-sm font-semibold">Exclusive Deals</p>
+    </div>
+
+    <div class="flex flex-col items-center min-w-[100px]">
+      <div class="bg-red-500 w-24 h-28 rounded-t-full flex items-center justify-center">
+        <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1760609852-summer-deals.png%3Fq%3D10&w=96&q=75" class="bg-red-500 w-24 h-28 rounded-t-full flex items-center justify-center object-cover">
+      </div>
+      <p class="mt-2 text-sm">Summer Deals</p>
+    </div>
+
+    <div class="flex flex-col items-center min-w-[100px]">
+      <div class="bg-red-500 w-24 h-28 rounded-t-full flex items-center justify-center">
+        <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1760609790-new-arrivals.png%3Fq%3D10&w=96&q=75" class="bg-red-500 w-24 h-28 rounded-t-full flex items-center justify-center object-cover">
+      </div>
+      <p class="mt-2 text-sm">New Arrival</p>
+    </div>
+
+    <div class="flex flex-col items-center min-w-[100px]">
+      <div class="bg-red-500 w-24 h-28 rounded-t-full flex items-center justify-center">
+        <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1760609752-meal-deals.png%3Fq%3D10&w=96&q=75" class="bg-red-500 w-24 h-28 rounded-t-full flex items-center justify-center object-cover">
+      </div>
+      <p class="mt-2 text-sm">Meal Deals</p>
+    </div>
+
+    <div class="flex flex-col items-center min-w-[100px]">
+      <div class="bg-red-500 w-24 h-28 rounded-t-full flex items-center justify-center">
+        <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1765265811-Beef-Range--1-.png%3Fq%3D10&w=96&q=75" class="bg-red-500 w-24 h-28 rounded-t-full flex items-center justify-center object-cover">
+      </div>
+      <p class="mt-2 text-sm">Premium Burgers</p>
+    </div>
+
+ <div class="flex flex-col items-center min-w-[100px]">
+      <div class="bg-red-500 w-24 h-28 rounded-t-full flex items-center justify-center">
+        <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1768916196-613354217_1198759299111601_943993935192891219_n.png%3Fq%3D10&w=96&q=75" class="bg-red-500 w-24 h-28 rounded-t-full flex items-center justify-center object-cover">
+      </div>
+      <p class="mt-2 text-sm">Our signature Roll Range</p>
+    </div>
+     <div class="flex flex-col items-center min-w-[100px]">
+      <div class="bg-red-500 w-24 h-28 rounded-t-full flex items-center justify-center">
+        <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1761574534-Lacha-Paratha-Burger--1-.png%3Fq%3D10&w=96&q=75" class="bg-red-500 w-24 h-28 rounded-t-full flex items-center justify-center object-cover">
+      </div>
+      <p class="mt-2 text-sm">Lacha Pratha</p>
+    </div>
+     <div class="flex flex-col items-center min-w-[100px]">
+      <div class="bg-red-500 w-24 h-28 rounded-t-full flex items-center justify-center">
+        <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1760609665-exclusive-family-deals.png%3Fq%3D10&w=96&q=75" class="bg-red-500 w-24 h-28 rounded-t-full flex items-center justify-center object-cover">
+      </div>
+      <p class="mt-2 text-sm">Exclusive Family Deals</p>
+    </div>
+     <div class="flex flex-col items-center min-w-[100px]">
+      <div class="bg-red-500 w-24 h-28 rounded-t-full flex items-center justify-center">
+        <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1760609629-burger-deals.png%3Fq%3D10&w=96&q=75" class="bg-red-500 w-24 h-28 rounded-t-full flex items-center justify-center object-cover">
+      </div>
+      <p class="mt-2 text-sm"> Burgers & Deals</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- SEARCH -->
+<section class="px-10 mt-6">
+  <div class="flex items-center bg-white border border-red-500 rounded-full px-5 py-3 shadow-sm">
+    <span class="text-gray-400 text-lg">🔍</span>
+    <input type="text"
+      placeholder="Search for crunch & munch"
+      class="ml-3 w-full outline-none text-xl">
+    <button class="bg-red-500 text-white w-10 h-10 flex items-center justify-center rounded-full">
+      →
+    </button>
+  </div>
+</section>
+
+
+<!-- POPULAR -->
+<section class="px-10 mt-6 mb-10 ml-6">
+  <h2 class="text-xl font-bold flex items-center gap-2">
+    🔥 Popular Items
+  </h2>
+  <p class="text-gray-500 text-sm">Most ordered right now</p>
+
+</section>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 ml-10">
+    <!-- Card 1 -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden relative">
+      <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1775988982-Deal-Indolj-Changes-1.jpg%3Fq%3D10&w=640&q=75" class="h-50 w-full object-cover"/>
+      <div class="p-4 bg-gradient-to-t from-red-200 to-white">
+        <h2 class="font-bold text-lg">Lacha Paratha Deal</h2>
+        <p class="text-black font-semibold">Rs. 1290</p>
+      </div>
+      <button class="absolute bottom-4 right-4 bg-red-600 text-white w-10 h-10 rounded-full text-xl">+</button>
+    </div>
+   <!-- Card 2 -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden relative">
+      <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1775899408-Burrito.webp%3Fq%3D10&w=640&q=75" class="h-50 w-full object-cover"/>
+      <div class="p-4 bg-gradient-to-t from-red-200 to-white">
+        <h2 class="font-bold text-lg">Spicy Gigantic Burrito</h2>
+        <p class="text-black font-semibold">Rs. 650</p>
+      </div>
+      <button class="absolute bottom-4 right-4 bg-red-600 text-white w-10 h-10 rounded-full text-xl">+</button>
+    </div>
+    <!-- Card 3 -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden relative">
+      <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1775899294-Summer-Deal.webp%3Fq%3D10&w=640&q=75" class="h-50 w-full object-cover"/>
+      <div class="p-4 bg-gradient-to-t from-red-200 to-white">
+        <h2 class="font-bold text-lg">SUMMER DEAL 1</h2>
+        <p class="text-black font-semibold">Rs. 620</p>
+      </div>
+      <button class="absolute bottom-4 right-4 bg-red-600 text-white w-10 h-10 rounded-full text-xl">+</button>
+    </div>
+  <!-- Card 4 -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden relative">
+      <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1775916410-chickncrunchburger.jpg%3Fq%3D10&w=640&q=75" class="h-50 w-ful object-cover">
+      <div class="p-4 bg-gradient-to-t from-red-200 to-white">
+        <h2 class="font-bold text-lg">Chick N’ Crunch Burger</h2>
+        <p class="text-black font-semibold">Rs. 310</p>
+      </div>
+      <button class="absolute bottom-4 right-4 bg-red-600 text-white w-10 h-10 rounded-full text-xl">+</button>
+    </div>
+  </div>
+
+  <div class="w-[1200px] h-[300px] rounded-2xl overflow-hidden px-30 ml-20">
+
+  <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1774512918-exclusive-deal-Banner-Fried-Chicken.webp%3Fq%3D10&w=1920&q=75" class="rounded-2xl" alt="">
+    </div>
+
+  <div class="w-80 bg-white rounded-2xl shadow-lg overflow-hidden ml-20">
+
+    <!-- Image Section -->
+    <div class="bg-red-600">
+      <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1771490586-637543339_1609921956707393_8331239044116942917_n%20-%20Copy.webp%3Fq%3D10&w=640&q=75" alt="Crunch & Munch" class="h-50 w-ful object-cover">
+    </div>
+
+    <!-- Content -->
+    <div class="p-4">
+      <h2 class="text-xl font-bold text-gray-800">Crunch & Munch</h2>
+      
+      <p class="text-sm text-gray-500 mt-1">
+        6 Chicken Strips, fries, 2 dips, and 2 330ml drink
+      </p>
+
+      <div class="flex items-center justify-between mt-4">
+        <p class="text-lg font-bold text-black">Rs. 990</p>
+
+        <button class="bg-red-500 hover:bg-red-600 text-white px-5 py-2 rounded-full font-semibold">
+          ADD
+        </button>
+  </div>
+    </div>
+
+  </div>
+  <br>
+<div class="w-[1200px] h-[300px]  rounded-2xl px-30 ml-20">
+
+  <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1774513000-summer-deal-new-banner3.webp%3Fq%3D10&w=1920&q=75" class="rounded-2xl" alt="">
+    </div>
+<div class="flex">
+      <div class="w-80 bg-white rounded-2xl shadow-lg overflow-hidden ml-20">
+
+    <!-- Image Section -->
+    <div class="bg-red-600">
+      <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1763463551-arabic%20nuggets.webp%3Fq%3D10&w=640&q=75" alt="Crunch & Munch" class="h-50 w-ful object-cover">
+    </div>
+
+    <!-- Content -->
+    <div class="p-4">
+      <b class="text-xl font-bold">Arabic Nuggets Deal</b>
+      
+      <p class="text-sm text-gray-500 mt-1">
+        6 pc Arabic Spicy Nuggets along with Fries, Al Baik Sauce, 1 Honey Mustard
+      </p>
+
+      <div class="flex items-center justify-between mt-4">
+        <p class="text-lg font-bold text-black">Rs. 990</p>
+
+        <button class="bg-red-500 hover:bg-red-600 text-white px-5 py-2 rounded-full font-semibold">
+          ADD
+        </button>
+  </div>
+    </div>
+
+  </div>
+  <div class="w-80 bg-white rounded-2xl shadow-lg overflow-hidden ml-6">
+
+    <!-- Image Section -->
+    <div class="bg-red-600">
+      <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1775988982-Deal-Indolj-Changes-1.webp%3Fq%3D10&w=640&q=75" alt="Crunch & Munch" class="h-50 w-ful object-cover">
+    </div>
+
+    <!-- Content -->
+    <div class="p-4">
+      <b class="text-xl font-bold ">Lacha Paratha Deal</b>
+      
+      <p class="text-sm text-gray-500 mt-1">
+       Any Chicken Lacha Paratha, any Beef Lacha Paratha along with 2 Drinks
+      </p>
+
+      <div class="flex items-center justify-between mt-4">
+        <p class="text-lg font-bold text-black">Rs. 1290</p>
+
+        <button class="bg-red-500 hover:bg-red-600 text-white px-5 py-2 rounded-full font-semibold">
+          ADD
+        </button>
+  </div>
+    </div>
+
+  </div>
+ <div class="w-80 bg-white rounded-2xl shadow-lg overflow-hidden ml-6">
+
+    <!-- Image Section -->
+    <div class="bg-red-600">
+      <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1775899294-Summer-Deal.webp%3Fq%3D10&w=640&q=75" alt="Crunch & Munch" class="h-50 w-ful object-cover">
+    </div>
+
+    <!-- Content -->
+    <div class="p-4">
+      <h2 class="text-xl font-bold">SUMMER DEAL 1</h2>
+      
+      <p class="text-sm text-gray-500 mt-1">
+        Chick N Crunch, Crispy Chicken Pc & Regular Drink [Can/345ml Drink]
+      </p>
+
+      <div class="flex items-center justify-between mt-4">
+        <p class="text-lg font-bold text-black">Rs. 620</p>
+
+        <button class="bg-red-500 hover:bg-red-600 text-white px-5 py-2 rounded-full font-semibold">
+          ADD
+        </button>
+  </div>
+    </div>
+
+  </div>
+</div>
+</div>
+ <br>
+<div class="w-[1200px] h-[300px]  rounded-2xl px-30 ml-20">
+
+  <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1774515360-new-arricals.webp%3Fq%3D10&w=1920&q=75" class="rounded-2xl" alt="">
+    </div>
+<div class="flex justify-center items-center">
+      <div class="w-[280px] h-[450px] bg-white rounded-2xl shadow-lg overflow-hidden">
+
+    <!-- Image Section -->
+    <div class="bg-red-600">
+      <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1763463551-arabic%20nuggets.webp%3Fq%3D10&w=640&q=75" alt="Crunch & Munch" class="h-50 w-ful object-cover">
+    </div>
+
+    <!-- Content -->
+    <div class="p-4">
+      <b class="text-xl font-bold">Arabic Nuggets Deal</b>
+      
+      <p class="text-sm text-gray-500 mt-1">
+        6 pc Arabic Spicy Nuggets along with Fries, Al Baik Sauce, 1 Honey Mustard
+      </p>
+
+      <div class="flex items-center justify-between mt-4">
+        <p class="text-lg font-bold text-black">Rs. 990</p>
+
+        <button class="bg-red-500 hover:bg-red-600 text-white px-5 py-2 rounded-full font-semibold">
+          ADD
+        </button>
+  </div>
+    </div>
+
+  </div>
+  <div class="w-[280px] h-[450px] bg-white rounded-2xl shadow-lg overflow-hidden ml-3">
+
+    <!-- Image Section -->
+    <div class="bg-red-600">
+      <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1767605629-0c310326-87a7-4af1-8641-bac4c818c771.webp%3Fq%3D10&w=640&q=75" alt="Crunch & Munch" class="h-50 w-ful object-cover">
+    </div>
+
+    <!-- Content -->
+    <div class="p-4">
+      <b class="text-xl font-bold ">Chicken Tikkah Boti Roll</b>
+      
+      <p class="text-sm text-gray-500 mt-1">
+       Golden crispy paratha paired with juicy BBQ chicken tikka boti, crunchy onion
+      </p>
+
+      <div class="flex items-center justify-between mt-4">
+        <p class="text-lg font-bold text-black">Rs. 450</p>
+
+        <button class="bg-red-500 hover:bg-red-600 text-white px-5 py-2 rounded-full font-semibold">
+          ADD
+        </button>
+  </div>
+    </div>
+
+  </div>
+ <div class="w-[280px] h-[450px] bg-white rounded-2xl shadow-lg overflow-hidden ml-3">
+
+    <!-- Image Section -->
+    <div class="bg-red-600">
+      <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1767605929-9b65c63c-d6f8-4894-968f-a1548db83353.webp%3Fq%3D10&w=640&q=75" alt="Crunch & Munch" class="h-50 w-ful object-cover">
+    </div>
+
+    <!-- Content -->
+    <div class="p-4">
+      <h2 class="text-xl font-bold">Chicken Crispy Roll</h2>
+      
+      <p class="text-sm text-gray-500 mt-1">
+        Golden crispy paratha paired with crispy chicken strips, smooth mayo, and a spicy
+      </p>
+
+      <div class="flex items-center justify-between mt-4">
+        <p class="text-lg font-bold text-black">Rs. 450</p>
+
+        <button class="bg-red-500 hover:bg-red-600 text-white px-5 py-2 rounded-full font-semibold">
+          ADD
+        </button>
+  </div>
+    </div>
+
+  </div>
+<div class="w-[280px] h-[450px] bg-white rounded-2xl shadow-lg overflow-hidden ml-3">
+
+    <!-- Image Section -->
+    <div class="bg-red-600">
+      <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1767605929-9b65c63c-d6f8-4894-968f-a1548db83353.webp%3Fq%3D10&w=640&q=75" alt="Crunch & Munch" class="h-50 w-ful object-cover">
+    </div>
+
+    <!-- Content -->
+    <div class="p-4">
+      <h2 class="text-xl font-bold">Crunchy Cheesey</h2>
+      
+      <p class="text-sm text-gray-500 mt-1">
+        A hearty bed of rice topped with crispy, golden chicken bites, drizzled with rich,
+      </p>
+
+      <div class="flex items-center justify-between mt-4">
+        <p class="text-lg font-bold text-black">Rs. 450</p>
+
+        <button class="bg-red-500 hover:bg-red-600 text-white px-5 py-2 rounded-full font-semibold">
+          ADD
+        </button>
+  </div>
+    </div>
+
+  </div>
+</div>
+</div>
+ <br>
+<div class="w-[1200px] h-[300px]  rounded-2xl px-30 ml-20">
+
+  <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1774517447-meal-deals.webp%3Fq%3D10&w=1920&q=75" class="rounded-2xl" alt="">
+    </div>
+<div class="flex justify-center items-center">
+      <div class="w-[280px] h-[450px] bg-white rounded-2xl shadow-lg overflow-hidden">
+
+    <!-- Image Section -->
+    <div class="bg-red-600">
+      <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1775905536-2-Pc-Meal-deal.webp%3Fq%3D10&w=640&q=75" alt="Crunch & Munch" class="h-50 w-ful object-cover">
+    </div>
+
+    <!-- Content -->
+    <div class="p-4">
+      <b class="text-xl font-bold">2 Piece Meal Deal</b>
+      
+      <p class="text-sm text-gray-500 mt-1">
+      2 Crispy Chicken Piece, 1 Regular Fries, 1 Coleslaw [Can/345ml] (Selecting)..
+      </p>
+
+      <div class="flex items-center justify-between mt-4">
+        <p class="text-lg font-bold text-black">Rs. 750</p>
+
+        <button class="bg-red-500 hover:bg-red-600 text-white px-5 py-2 rounded-full font-semibold">
+          ADD
+        </button>
+  </div>
+    </div>
+
+  </div>
+  <div class="w-[280px] h-[450px] bg-white rounded-2xl shadow-lg overflow-hidden ml-3">
+
+    <!-- Image Section -->
+    <div class="bg-red-600">
+      <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1775905458-Ultimate-Feast-Box.webp%3Fq%3D10&w=640&q=75" alt="Crunch & Munch" class="h-50 w-ful object-cover">
+    </div>
+
+    <!-- Content -->
+    <div class="p-4">
+      <b class="text-xl font-bold ">Ultimate Feast Box</b>
+      
+      <p class="text-sm text-gray-500 mt-1">
+       5 piece Crispy Chicken, 1 Large Fries & 2 Regular drinks [Can/345ml] (Selecting)..
+      </p>
+
+      <div class="flex items-center justify-between mt-4">
+        <p class="text-lg font-bold text-black">Rs. 1390</p>
+
+        <button class="bg-red-500 hover:bg-red-600 text-white px-5 py-2 rounded-full font-semibold">
+          ADD
+        </button>
+  </div>
+    </div>
+
+  </div>
+ <div class="w-[280px] h-[450px] bg-white rounded-2xl shadow-lg overflow-hidden ml-3">
+
+    <!-- Image Section -->
+    <div class="bg-red-600">
+      <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1775905250-Flavor-Craver.webp%3Fq%3D10&w=640&q=75" alt="Crunch & Munch" class="h-50 w-ful object-cover">
+    </div>
+
+    <!-- Content -->
+    <div class="p-4">
+      <h2 class="text-xl font-bold">Flavor Craver</h2>
+      
+      <p class="text-sm text-gray-500 mt-1">
+        Zenga Burger, 1 Pc Chicken, Regular Fries, Coleslaw & 1 Regular Drink [Can/345ml]
+      </p>
+
+      <div class="flex items-center justify-between mt-4">
+        <p class="text-lg font-bold text-black">Rs. 1050</p>
+
+        <button class="bg-red-500 hover:bg-red-600 text-white px-5 py-2 rounded-full font-semibold">
+          ADD
+        </button>
+  </div>
+    </div>
+
+  </div>
+<div class="w-[280px] h-[450px] bg-white rounded-2xl shadow-lg overflow-hidden ml-3">
+
+    <!-- Image Section -->
+    <div class="bg-red-600">
+      <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1775905437-Ulimate-Crunch.webp%3Fq%3D10&w=640&q=75" alt="Crunch & Munch" class="h-50 w-ful object-cover">
+    </div>
+
+    <!-- Content -->
+    <div class="p-4">
+      <h2 class="text-xl font-bold">Crunchy Cheesey</h2>
+      
+      <p class="text-sm text-gray-500 mt-1">
+        A hearty bed of rice topped with crispy, golden chicken bites, drizzled with rich,
+      </p>
+
+      <div class="flex items-center justify-between mt-4">
+        <p class="text-lg font-bold text-black">Rs. 1560</p>
+
+        <button class="bg-red-500 hover:bg-red-600 text-white px-5 py-2 rounded-full font-semibold">
+          ADD
+        </button>
+  </div>
+    </div>
+
+  </div>
+</div>
+</div>
+<div class="w-[1200px] h-[300px]  rounded-2xl px-30 ml-20">
+
+  <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1774530198-beverages.webp%3Fq%3D10&w=1920&q=75" class="rounded-2xl" alt="">
+    </div>
+<div class="flex justify-center items-center">
+      <div class="w-[280px] h-[400px] bg-white rounded-2xl shadow-lg overflow-hidden">
+
+    <!-- Image Section -->
+    <div class="bg-red-600">
+      <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1775907708-Regular-Water.webp%3Fq%3D10&w=640&q=75" alt="Crunch & Munch" class="h-50 w-ful object-cover">
+    </div>
+
+    <!-- Content -->
+    <div class="p-4">
+      <b class="text-xl font-bold">Premium Drinking Water</b>
+
+      <div class="flex items-center justify-between mt-4">
+        <p class="text-lg font-bold text-black">Rs. 100</p>
+
+        <button class="bg-red-500 hover:bg-red-600 text-white px-5 py-2 rounded-full font-semibold">
+          ADD
+        </button>
+  </div>
+    </div>
+
+  </div>
+  <div class="w-[280px] h-[400px] bg-white rounded-2xl shadow-lg overflow-hidden ml-3">
+
+    <!-- Image Section -->
+    <div class="bg-red-600">
+      <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1775907708-Regular-Water.webp%3Fq%3D10&w=640&q=75" alt="Crunch & Munch" class="h-50 w-ful object-cover">
+    </div>
+
+    <!-- Content -->
+    <div class="p-4">
+      <b class="text-xl font-bold ">Premium Drinking Water</b>
+
+      <div class="flex items-center justify-between mt-4">
+        <p class="text-lg font-bold text-black">Rs. 120</p>
+
+        <button class="bg-red-500 hover:bg-red-600 text-white px-5 py-2 rounded-full font-semibold">
+          ADD
+        </button>
+  </div>
+    </div>
+
+  </div>
+ <div class="w-[280px] h-[400px] bg-white rounded-2xl shadow-lg overflow-hidden ml-3 mr-80">
+
+    <!-- Image Section -->
+    <div class="bg-red-600">
+      <img src="https://kababjeesfriedchicken.com/_next/image?url=https%3A%2F%2Fassets.indolj.io%2Fupload%2F1775907756-Regular-Drink.webp%3Fq%3D10&w=640&q=75" alt="Crunch & Munch" class="h-50 w-ful object-cover">
+    </div>
+
+    <!-- Content -->
+    <div class="p-4">
+      <h2 class="text-xl font-bold">REGULAR DRINK</h2>
+
+      <div class="flex items-center justify-between mt-4">
+        <p class="text-lg font-bold text-black">Rs. 150</p>
+
+        <button class="bg-red-500 hover:bg-red-600 text-white px-5 py-2 rounded-full font-semibold">
+          ADD
+        </button>
+  </div>
+    </div>
+
+  </div>
+  </div>
+ <div class="items-center justify-center text-center">
+    <img src="https://kababjeesfriedchicken.com/_next/image?url=%2Fassets%2Fimages%2Fkababbjeesfriedchicken%2FLogo.png&w=256&q=75" class="w-ful py-3 ml-[500px]">
+
+   <h2 class="text-2xl font-bold mb-4">Kababjees Fried Chicken – Redefining the fast-food experience with its <br> exceptional fried chicken</h2>
+<p class="text-gray-700">
+  This haven for fried chicken enthusiasts serves up an array of tantalizing options, featuring a menu that boasts the crispiest and most flavorful chicken in the city. At Kababjees Fried Chicken, each dish is a masterpiece, from the classic Crispy Chicken to the ever-popular Crispy Zenga Burger.
+</p>
+<a href="Read More"></a>
+  <div class="flex flex-col md:flex-row justify-center items-start space-y-6 md:space-y-0 md:space-x-8 p-4">
+  <!-- Contact Us -->
+  <div class="text-center md:text-left">
+    <h3 class="text-xl font-semibold mb-2">Contact us</h3>
+    <a href="tel:021111666111" class="flex items-center text-black no-underline hover:underline">
+      <span class="text-red-600 mr-2">&#9742;</span> 021-111-666-111
+    </a>
+  </div>
+  
+  <!-- Follow us -->
+  <div class="text-center md:text-left">
+    <h3 class="text-xl font-semibold mb-2">Follow us</h3>
+    <div class="flex space-x-4 justify-center md:justify-start">
+      <a href="https://facebook.com" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png" alt="Facebook" class="w-6 h-6">
+      </a>
+      <a href="https://instagram.com" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram" class="w-6 h-6">
+      </a>
+    </div>
+  </div>
+  
+  <!-- Get The App! -->
+  <div class="text-center md:text-left">
+    <h3 class="text-xl font-semibold mb-2">Get The App!</h3>
+    <p class="mb-2">App is where the fun is! It's Easy, Fast and Convenient</p>
+    <div class="flex space-x-4 justify-center md:justify-start">
+      <a href="#">
+        <img src="https://kababjeesfriedchicken.com/_next/image?url=%2Fassets%2Fimages%2Fapp-store.png&w=128&q=75" alt="App Store" class="w-32 h-auto">
+      </a>
+      <a href="#">
+        <img src="https://kababjeesfriedchicken.com/_next/image?url=%2Fassets%2Fimages%2Fgoogle-play.png&w=128&q=75" alt="Google Play" class="w-32 h-auto">
+      </a>
+    </div>
+  </div>
+</div>
+<p class="text-center mt-4 text-sm text-gray-600">
+  Powered by <a href="#" class="text-blue-600 hover:underline">Indol</a> |
+   <a href="#" class="text-blue-600 hover:underline">Privacy Policy</a> |
+    <a href="#" class="text-blue-600 hover:underline">FAQs</a>
+</p>
+ </div>
+</body>
+</html>
